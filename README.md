@@ -1,7 +1,8 @@
 # Web-Develepoment-Mini-Project
 
-Name: Yaddanapudi Kavya Sankeerthana
+*Name:* Yaddanapudi Kavya Sankeerthana
 
-Roll No. : 26001435
+*Roll Number:* 26001435
 
-Student Information Portal
+*Student Information Portal*
+
